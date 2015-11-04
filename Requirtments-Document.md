@@ -22,6 +22,6 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 ###  1.8 Lightning Violations
 ###  1.9 Elements Colour Violations
 
-1. jkj
-1. kkkkkkk
-2. klkl
+1. jjkj
+1.1 jjn
+1.1.1 j
