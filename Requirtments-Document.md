@@ -7,7 +7,7 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 
 ## 1.Violations
 ###  1.1 Pavement Violations
-#### 1.1.1 Authenticated user should create a violation by providing details along with the violation photo if the ramp's slope exceeds 1:12.
+#### 1.1.1 Authenticated user should create a violation by providing details along with the violation photo if the ramp's slope exceeds [1:12].
 #### 1.1.2 Authenticated user should create a violation by providing details along with the violation photo if the ramp's width is below 915 mm.
 #### 1.1.3 Authenticated user should create a violation by providing details along with the violation photo if the ramp's surface is slippery, non durable or weak.
 #### 1.1.1.4 Authenticated user should create a violation by providing details along with the violation photo if there are any obstacle on/around the ramp
