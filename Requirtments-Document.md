@@ -28,3 +28,4 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.2.2| Authenticated user should create a violation if there is any water grating that makes the pedestrian way hard or impossible to follow   | Sub Section [Water grating] | 1 | 04/11/2015
 2.2.3| Authenticated user should create a violation if there is any obstacle  that makes the pedestrian way hard or impossible to follow   | Sub Section [Obstacle] | 1 | 04/11/2015
 2.2.3| Authenticated user should create a violation if the pedestrian way's surface slippery, non durable or weak.  | Sub Section [Surface] | 1 | 04/11/2015
+2.3| Authenticated user should create Car Parking Area Violations| Sub Section [Car Parking Area Violations] | 1 | 04/11/2015
