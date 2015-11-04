@@ -5,7 +5,7 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 
 #Functional Requirments
 
-## 1.Basic Violations
+## 1.Violations
 ###  1.1 Pavement Violations
 ###  1.2 Architectural Violations
 ###  1.3 Car Parking Area Violations
