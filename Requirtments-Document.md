@@ -19,13 +19,13 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.2.2| Authenticated user should create the violation if there is any water grating that makes the pedestrian way hard or impossible to follow   | Sub Section [Water grating] | 1 | 13/10/2015
 2.2.3| Authenticated user should create the violation if there is any obstacle  that makes the pedestrian way hard or impossible to follow   | Sub Section [Obstacle] | 1 | 13/10/2015
 2.2.3| Authenticated user should create the violation if the pedestrian way's surface is non standard. | Sub Section [Surface] | 1 | 13/10/2015
-2.3| Authenticated user should create Car Parking Area Violations| Main Section [Car Parking Area Violations] | 1 | 04/11/2015
+2.3| Authenticated user should create Car Parking Area Violations| Main Section [Car Parking Area Violations] | 1 | 13/10/2015
 2.3.1| Authenticated user should create the violation if the car parking slots number is under the minimum capacity.| Sub Section [Capacity[1]] | 1 | 13/10/2015
 2.3.2| Authenticated user should create the violation if the car parking slots are far away from the main entrance of building.| Sub Section [Distance[1]] | 1 | 13/10/2015
 2.3.3| Authenticated user should create the violation if the car parking slots are not standard one.| Sub Section [Non Standard[1]] | 1 | 13/10/2015
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
-2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 04/11/2015
+2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 13/10/2015
 2.5| Authenticated user should create Street Decoration Violations| Main Section [Street Decoration Violations] | 1 | 13/10/2015
 2.5.1| Authenticated user should create the violation if the signboard is not standard| Sub Section [Signboard[1]] | 1 | 13/10/2015
 2.5.2| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
