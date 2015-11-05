@@ -7,10 +7,11 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 ## 1. General Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
-1.1| Any visitor should register using a unique email, username and strong password|  | 1 | 13/10/2015
+1.1| Any visitor should register by providing mandatory fields which are unique email, username and strong password and also optional fields name,surname,address,age,sex,address.|  | 1 | 13/10/2015
 1.2| User should login the app by providing "Email" and "Password"|  | 1 | 13/10/2015
-1.3| User should recover his/her password using "Forgot Password"|  | 1 | 13/10/2015
-1.3| User should recover his/her password using "Forgot Password"|  | 1 | 13/10/2015
+1.3| User should recover his/her password by clicking "Forgot Password"|  | 1 | 13/10/2015
+1.4| User should update his/her profile details such as name,surname,address,age,sex by clicking "My Profile" link|  | 1 | 13/10/2015
+1.5| User should list all the violations by using filters such as date,location,type|  | 1 | 13/10/2015
 ## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
