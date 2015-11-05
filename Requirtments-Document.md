@@ -3,8 +3,15 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 
 #Definitions
 
-#Functional Requirments
-
+#Functional Requirements
+## 1. General Requirements 
+Req#|Requirement|Comments|Priority|Date Rvwd
+----|-----------|--------|--------|---------
+1.1| Any visitor should register using a unique email, username and strong password|  | 1 | 13/10/2015
+1.2| User should login the app by providing "Email" and "Password"|  | 1 | 13/10/2015
+1.3| User should recover his/her password using "Forgot Password"|  | 1 | 13/10/2015
+1.3| User should recover his/her password using "Forgot Password"|  | 1 | 13/10/2015
+## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
 2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones | 2 | 13/10/2015
