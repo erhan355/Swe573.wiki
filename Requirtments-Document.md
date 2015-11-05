@@ -11,7 +11,6 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.2| User should login the app by providing "Email" and "Password"|  | 1 | 13/10/2015
 1.3| User should recover his/her password by clicking "Forgot Password"|  | 1 | 13/10/2015
 1.4| User should update his/her profile  "My Profile" link|  | 1 | 13/10/2015
-1.5| User should list all the violations by using filters such as date,location,type|  | 1 | 13/10/2015
 ## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
