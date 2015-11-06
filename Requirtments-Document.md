@@ -47,7 +47,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists  | Sub Section [Stairway[1]] | 1 | 13/10/2015
 2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists  | Sub Section [Safety Rail[1]] | 1 | 13/10/2015
 2.7| Authenticated user should create Building Element Violations | Main Section [Building Element Violations] | 1 | 13/10/2015
-2.7.1| Authenticated user should create the violation if there is not any stoop at on the ramp throughout door| Sub Section [Stoop] | 1 | 13/10/2015
+2.7.1| Authenticated user should create the violation if there is any stoop at gate/door| Sub Section [Stoop] | 1 | 13/10/2015
 2.7.2| Authenticated user should create the violation if the  door is non standard  | Sub Section [Door[1]] | 1 | 13/10/2015
 2.7.3| Authenticated user should create the violation if the reception area is non standard  | Sub Section [Reception Area[1]] | 1 | 13/10/2015
 2.7.4| Authenticated user should create the violation if the corridor is non standard  | Sub Section [Corridor[1]] | 1 | 13/10/2015
@@ -59,4 +59,6 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.8.1| Authenticated user should create the violation if the building wall or floor is bright | Sub Section [Bright] | 1 | 13/10/2015
 2.8.2| Authenticated user should create the violation if lightning is heterogeneous  | Sub Section [Heterogeneous  ] | 1 | 13/10/2015
 2.9| Authenticated user should create Lightning Violations| Main Section [Elements Colour Violations] | 1 | 13/10/2015
-2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on. | Sub Section [Elements Colour Violations] | 1 | 13/10/2015
+2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on. | Sub Section [Non Standard] | 1 | 13/10/2015
+2.10| Authenticated user should create Switch and Plug Violations| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
+2.10.1| Authenticated user should create the violation if swicth or plug is non standart| Sub Section [Non Standard] | 1 | 13/10/2015
