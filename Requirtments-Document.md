@@ -47,13 +47,14 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists  | Sub Section [Stairway[1]] | 1 | 13/10/2015
 2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists  | Sub Section [Safety Rail[1]] | 1 | 13/10/2015
 2.7| Authenticated user should create Building Element Violations | Main Section [Building Element Violations] | 1 | 13/10/2015
-2.7.1| Authenticated user should create the violation if there is any stoop at the gate  | Sub Section [Stoop] | 1 | 13/10/2015
-2.7.2| Authenticated user should create the violation if there is door that is non standard  | Sub Section [Gate[1]] | 1 | 13/10/2015
+2.7.1| Authenticated user should create the violation if there is not any stoop at on the ramp throughout door| Sub Section [Stoop] | 1 | 13/10/2015
+2.7.2| Authenticated user should create the violation if the  door is non standard  | Sub Section [Door[1]] | 1 | 13/10/2015
 2.7.3| Authenticated user should create the violation if the reception area is non standard  | Sub Section [Reception Area[1]] | 1 | 13/10/2015
 2.7.4| Authenticated user should create the violation if the corridor is non standard  | Sub Section [Corridor[1]] | 1 | 13/10/2015
 2.7.5| Authenticated user should create the violation if the elevator is non standard  | Sub Section [Elevator[1]] | 1 | 13/10/2015
 2.7.6| Authenticated user should create the violation if the stairway is non standard  | Sub Section [Stairway [1]] | 1 | 13/10/2015
 2.7.8| Authenticated user should create the violation if the WC is non standard  | Sub Section [WC[1]] | 1 | 13/10/2015
+2.7.9| Authenticated user should create the violation if the ramp is non standard or doesn't exists  | Sub Section [Ramp[1]] | 1 | 13/10/2015
 2.8| Authenticated user should create Lightning Violations| Main Section [Lightning Violations] | 1 | 13/10/2015
 2.8.1| Authenticated user should create the violation if the building wall or floor is bright | Sub Section [Bright] | 1 | 13/10/2015
 2.8.2| Authenticated user should create the violation if lightning is heterogeneous  | Sub Section [Heterogeneous  ] | 1 | 13/10/2015
