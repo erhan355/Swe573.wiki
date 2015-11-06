@@ -7,14 +7,20 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 ## 1. General Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
-1.1| Any visitor should register by providing mandatory fields which are unique email, username and strong password and also optional fields name,surname,address,age,sex,address.|  | 1 | 13/10/2015
-1.2| User should login the app by providing "Email" and "Password".|  | 1 | 13/10/2015
-1.3| User should recover his/her password by clicking "Forgot Password".|  | 1 | 13/10/2015
-1.4| User should update his/her profile  "My Profile" link.|  | 1 | 13/10/2015
-1.4| User should create by selecting "Main Section"  "My Profile" link.|  | 1 | 13/10/2015
-1.5| User should list all the violations by using filters such as date,location,type,status. |  | 1 | 13/10/2015
-1.6| User should edit the violation fields including description,media. |  | 1 | 13/10/2015
-1.7| User should edit the violation fields including description,media. |  | 1 | 13/10/2015
+1.1| Any visitor should register by providing mandatory fields which are unique email, 
+username and strong password and also optional fields name,surname,address,age,sex,address.
+|  | 1 | 13/10/2015
+1.2| Authenticated user should login the application by providing "Email" and "Password".|  | 1 | 13/10/2015
+1.3| Authenticated user should recover his/her password by clicking "Forgot Password".|  | 1 | 13/10/2015
+1.4| Authenticated user should update his/her profile by clicking  "My Profile" link.|  | 1 | 13/10/2015
+1.4| Authenticated user should create violations by clicking "Create Violation" link.|  | 1 | 13/10/2015
+1.4| There should be mandatory fields represented as section,sub section and geocode when creating violation.
+|  | 1 | 13/10/2015
+1.4| Uploading a violation photo(except some sort of violations referred at Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
+1.4| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
+1.4| The initial status of violation should be "Active" |  | 1 | 13/10/2015
+1.4| Authenticated user  should change the violation status,description irrespective of the violation creator  |  | 1 | 13/10/2015
+
 
 ## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
