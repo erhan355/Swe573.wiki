@@ -94,3 +94,21 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ![Use Case 1](http://i67.tinypic.com/24oq5wp.jpg).
 ![Use Case 2](http://i68.tinypic.com/xf92u0.jpg).
 
+##Design Constraints
+###Storage Space
+
+* SCALE: The application’s need of hard drive space.
+* METER: MB.
+* MUST: No more than 20 MB.
+* PLAN: No more than 15 MB.
+* WISH: No more than 10 MB.
+* MB: DEFINED: Megabyte
+
+### Application memory usage
+
+* SCALE: The amount of Operating System Memory occupied by the application.
+* METER: Observations done from the performance log during testing
+* MUST: No more than 20 MB.
+* PLAN: No more than 16 MB.
+* WISH: No more than 10 MB.
+* MB: DEFINED: Megabyte
