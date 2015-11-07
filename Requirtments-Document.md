@@ -12,13 +12,18 @@ username and strong password and also optional fields name,surname,address,age,s
 1.2| Authenticated user should login the application by providing "Email" and "Password".|  | 1 | 13/10/2015
 1.3| Authenticated user should recover his/her password by clicking "Forgot Password".|  | 1 | 13/10/2015
 1.4| Authenticated user should update his/her profile by clicking  "My Profile" link.|  | 1 | 13/10/2015
-1.4| Authenticated user should create violations by clicking "Create Violation" link.|  | 1 | 13/10/2015
-1.4| There should be mandatory fields represented as section,sub section and geocode when creating violation.|  | 1 | 13/10/2015
-1.4| Uploading a violation photo(except some sort of violations referred at Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
-1.4| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
-1.4| The initial status of violation should be "Active" |  | 1 | 13/10/2015
-1.4| Authenticated user  should change the violation status,description irrespective of the violation creator  |  | 1 | 13/10/2015
-
+1.5| Authenticated user should create violations by clicking "Create Violation" link.|  | 1 | 13/10/2015
+1.6| There should be mandatory fields represented as section,sub section and geocode when creating violation.|  | 1 | 13/10/2015
+1.7| Uploading a violation photo(except some sort of violations referred at Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
+1.8| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
+1.9| The initial status of violation should be "Active" |  | 1 | 13/10/2015
+1.10| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
+1.10.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.10.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.10.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
+1.10.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
+1.11| Authenticated user should report abuse |  | 1 | 13/10/2015
+1.11| Authenticated user should view their previous comments,edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
 
 ## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
