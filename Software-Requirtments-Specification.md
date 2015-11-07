@@ -33,7 +33,8 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.10.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
 1.10.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
 1.11| Authenticated user should report abuse |  | 1 | 13/10/2015
-1.11| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
+1.12| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
+1.13| Adminstrator should edit,delete violations and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
 
 ### 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
@@ -82,3 +83,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on. | Sub Section [Non Standard] | 1 | 13/10/2015
 2.10| Authenticated user should create Switch and Plug Violations| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
 2.10.1| Authenticated user should create the violation if switch or plug is non standart| Sub Section [Non Standard] | 1 | 13/10/2015
+##Non Functional Requirements
+1. Platform should be Android application that supports Android 4.4(Kit Kat) and above
+2. Development should be implemented by using Android Studio 1.4.1
+##Use Cases
