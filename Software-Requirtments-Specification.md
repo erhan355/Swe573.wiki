@@ -1,10 +1,17 @@
-# Project Description
-The aim of the this project is to create an Android App called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing nearby violations, getting notifications.
+#Introduction
+This section gives a scope description and overview of everything included in this SRS document. Also,
+the purpose for this document is described and a list of abbreviations and definitions is provided. 
 
-#Definitions
+## Purpose
+The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities. Any changes to these requirements require the full consent of both parties.
 
-#Functional Requirements
-## 1. General Requirements 
+## Scope
+The aim of the this project is to create an Android App called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing nearby violations, getting notifications.The application is made for a smart phone running Android version 4.4 Kitkat and higher.
+##Definitions
+
+##References
+##Functional Requirements
+### 1. General Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
 1.1| Any visitor should register by providing mandatory fields which are unique email,username and strong password and also optional fields name,surname,address,age,sex,address.|  | 1 | 13/10/2015
@@ -24,7 +31,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.11| Authenticated user should report abuse |  | 1 | 13/10/2015
 1.11| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
 
-## 2. Violation Specific Requirements 
+### 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
 2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones | 2 | 13/10/2015
