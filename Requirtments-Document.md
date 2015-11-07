@@ -7,8 +7,7 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 ## 1. General Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
-1.1| Any visitor should register by providing mandatory fields which are unique email, 
-username and strong password and also optional fields name,surname,address,age,sex,address.|  | 1 | 13/10/2015
+1.1| Any visitor should register by providing mandatory fields which are unique email,username and strong password and also optional fields name,surname,address,age,sex,address.|  | 1 | 13/10/2015
 1.2| Authenticated user should login the application by providing "Email" and "Password".|  | 1 | 13/10/2015
 1.3| Authenticated user should recover his/her password by clicking "Forgot Password".|  | 1 | 13/10/2015
 1.4| Authenticated user should update his/her profile by clicking  "My Profile" link.|  | 1 | 13/10/2015
@@ -23,7 +22,7 @@ username and strong password and also optional fields name,surname,address,age,s
 1.10.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
 1.10.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
 1.11| Authenticated user should report abuse |  | 1 | 13/10/2015
-1.11| Authenticated user should view their previous comments,edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
+1.11| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
 
 ## 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
