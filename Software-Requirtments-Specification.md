@@ -10,6 +10,8 @@ The aim of the this project is to create an Android App called,Accessibility Vio
 * AVSP: Accessibility Violation Sharing Platform
 * Visitor: It can be an unregistered person or registered but hasn't logged in yet.
 * Authenticated user: The person who has logged in the application.
+
+
 ##References
 [1] Mimari Erişilebilirlik Klavuzu, Özlem Belir
 ##Functional Requirements
