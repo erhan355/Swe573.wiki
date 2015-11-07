@@ -84,6 +84,11 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.10| Authenticated user should create Switch and Plug Violations| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
 2.10.1| Authenticated user should create the violation if switch or plug is non standart| Sub Section [Non Standard] | 1 | 13/10/2015
 ##Non Functional Requirements
+
 1. Platform should be Android application that supports Android 4.4(Kit Kat) and above
 2. Development should be implemented by using Android Studio 1.4.1
+
+
 ##Use Cases
+
+![Use Case 1](http://i67.tinypic.com/24oq5wp.jpg).
