@@ -92,3 +92,5 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ##Use Cases
 
 ![Use Case 1](http://i67.tinypic.com/24oq5wp.jpg).
+![Use Case 2](http://i68.tinypic.com/xf92u0.jpg).
+
