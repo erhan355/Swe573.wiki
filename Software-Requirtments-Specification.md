@@ -3,8 +3,7 @@ This section gives a scope description and overview of everything included in th
 the purpose for this document is described and a list of abbreviations and definitions is provided. 
 
 ## Purpose
-The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities. Any changes to these requirements require the full consent of both parties.
-
+The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities.
 ## Scope
 The aim of the this project is to create an Android App called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing nearby violations.The application is made for a smart phone running Android version 4.4 Kitkat and higher.
 ##Definitions
