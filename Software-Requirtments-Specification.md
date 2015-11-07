@@ -6,10 +6,13 @@ the purpose for this document is described and a list of abbreviations and defin
 The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities. Any changes to these requirements require the full consent of both parties.
 
 ## Scope
-The aim of the this project is to create an Android App called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing nearby violations, getting notifications.The application is made for a smart phone running Android version 4.4 Kitkat and higher.
+The aim of the this project is to create an Android App called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing nearby violations.The application is made for a smart phone running Android version 4.4 Kitkat and higher.
 ##Definitions
-
+*AVSP:Accessibility Violation Sharing Platform
+*Visitor: It cane be an unregistered person or registered but hasn't logged in yet.
+*Authenticated user: The person who has logged in the application.
 ##References
+[1] Mimari Erişilebilirlik Klavuzu, Özlem Belir
 ##Functional Requirements
 ### 1. General Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
