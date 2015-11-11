@@ -5,7 +5,7 @@ the purpose for this document is described and a list of abbreviations and defin
 ## Purpose
 The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities.
 ## Scope
-The aim of the this project is to create an Android App and Web Application called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing/grouping violations.The application is made for a smart phone running Android version 4.4 Kitkat and higher.The web part of the application is going to be "Asp.Net MVC 5" application. 
+The aim of the this project is to create an Android App and Web Application called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing/grouping violations.The application is made for a smart phone should run Android version 4.4 Kitkat and higher.The web part of the application is going to be "Asp.Net MVC 5" application. 
 ##Definitions
 * AVSP: Accessibility Violation Sharing Platform
 * Visitor: It can be an unregistered person or registered but hasn't logged in yet.
@@ -27,14 +27,18 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.7| Uploading a violation photo(except some sort of violations referred at Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
 1.8| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
 1.9| The initial status of violation should be "Active" |  | 1 | 13/10/2015
-1.10| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
-1.10.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.10.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.10.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
-1.10.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
-1.11| Authenticated user should report abuse |  | 1 | 13/10/2015
-1.12| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
-1.13| Adminstrator should edit,delete violations and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
+1.10| Authenticated user should provide inputs when he/she creates the violation.|  | 1 | 13/10/2015
+1.11| There should be severity for every type violation represented as Low, Medium, High Critical and Undetermined|  | 1 | 13/10/2015
+1.12| Application should assess the severity of the violation if any measurement input provided |  | 1 | 13/10/2015
+1.13| There should be severity for every type violation represented as Low, Medium, High and Critical|  | 1 | 13/10/2015
+1.14| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
+1.15.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.15.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.15.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
+1.15.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
+1.16| Authenticated user should report abuse |  | 1 | 13/10/2015
+1.17| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
+1.18| Adminstrator should edit,delete violations and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
 
 ### 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
