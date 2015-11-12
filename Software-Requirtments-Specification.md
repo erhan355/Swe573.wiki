@@ -23,14 +23,15 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.3| Authenticated user should recover his/her password by clicking "Forgot Password".|  | 1 | 13/10/2015
 1.4| Authenticated user should update his/her profile by clicking  "My Profile" link.|  | 1 | 13/10/2015
 1.5| Authenticated user should create violations by clicking "Create Violation" link.|  | 1 | 13/10/2015
-1.6| There should be mandatory fields represented as section,sub section and geocode when creating violation.|  | 1 | 13/10/2015
-1.7| Uploading a violation photo(except some sort of violations referred at Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
+1.6| There should be mandatory fields to select represented as section,sub section and geocode when creating violation.|  | 1 | 13/10/2015
+1.7| Uploading a violation photo(except some sort of violations specified in Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
 1.8| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
 1.9| The initial status of violation should be "Active" |  | 1 | 13/10/2015
 1.10| Authenticated user should provide inputs when he/she creates the violation.|  | 1 | 13/10/2015
+1.10| According to violation type, the violation fields should be changed dynamically.|  | 1 | 13/10/2015
 1.11| There should be severity for every type violation represented as Low, Medium, High Critical and Undetermined|  | 1 | 13/10/2015
-1.12| Application should assess the severity of the violation if any measurement input provided |  | 1 | 13/10/2015
-1.13| There should be severity for every type violation represented as Low, Medium, High and Critical|  | 1 | 13/10/2015
+1.12| Application should assess the severity of the violation if the measurement input provided by the creator or later by the any authenticated user |  | 1 | 13/10/2015
+1.13| The initial severity of violation should be "Undetermined" if violation has dynamic quantifiable areas(such as width,slope,height) and those not provided or the creator hasn't provided any measurement input   |  | 1 | 13/10/2015
 1.14| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
 1.15.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
 1.15.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
