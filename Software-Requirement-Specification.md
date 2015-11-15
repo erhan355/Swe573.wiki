@@ -28,18 +28,21 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.8| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
 1.9| The initial status of violation should be "Active" |  | 1 | 13/10/2015
 1.10| Authenticated user should provide inputs when he/she creates the violation.|  | 1 | 13/10/2015
-1.10| According to violation type, the violation fields should be changed dynamically.|  | 1 | 13/10/2015
-1.11| There should be severity for every type violation represented as Low, Medium, High Critical and Undetermined|  | 1 | 13/10/2015
-1.12| Application should assess the severity of the violation if the measurement input provided by the creator or later by the any authenticated user |  | 1 | 13/10/2015
-1.13| The initial severity of violation should be "Undetermined" if violation has dynamic quantifiable areas(such as width,slope,height) and those not provided or the creator hasn't provided any measurement input   |  | 1 | 13/10/2015
-1.14| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
-1.15.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.15.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.15.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
-1.15.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
-1.16| Authenticated user should report abuse |  | 1 | 13/10/2015
-1.17| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
-1.18| Adminstrator should edit,delete violations and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
+1.11| According to violation type, the violation fields should be changed dynamically.|  | 1 | 13/10/2015
+1.12| There should be severity for every type of violation represented as Low, Medium, High Critical and Undetermined|  | 1 | 13/10/2015
+1.13| The initial severity of violation should be "Undetermined"|  | 1 | 13/10/2015
+1.14| Application should assess the severity of the violation if the violation has dynamic quantifiable areas and those are provided by any authenticated user(such as width,slope,height)|  | 1 | 13/10/2015
+1.15| Authenticated user should have right to cast vote in order to assess the severity of the violation |  | 1 | 13/10/2015
+1.16|  The actual severity of the violation should be the average of the severity calculated by the application and assessed by the authenticated users.|  | 1 | 13/10/2015
+1.17| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
+1.17.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.17.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
+1.17.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
+1.17.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
+1.18| Authenticated user should report abuse |  | 1 | 13/10/2015
+1.19| Authenticated user should comment on violation |  | 1 | 13/10/2015
+1.20| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
+1.21| Adminstrator should edit violations, ban users and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
 
 ### 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
