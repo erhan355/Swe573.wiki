@@ -25,40 +25,41 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 1.5| Authenticated user should create violations by clicking "Create Violation" link.|  | 1 | 13/10/2015
 1.6| There should be mandatory fields to select represented as section,sub section and geocode when creating violation.|  | 1 | 13/10/2015
 1.7| Uploading a violation photo(except some sort of violations specified in Violation Specific Requirements) should also be mandatory when creating violation.|  | 1 | 13/10/2015
-1.8| There should be status of every violation named as "Active" and "Solved" |  | 1 | 13/10/2015
-1.9| The initial status of violation should be "Active" |  | 1 | 13/10/2015
-1.10| Authenticated user should provide inputs when he/she creates the violation.|  | 1 | 13/10/2015
-1.11| According to violation type, the violation fields should be changed dynamically.|  | 1 | 13/10/2015
-1.12| There should be severity for every type of violation represented as Low, Medium, High Critical and Undetermined|  | 1 | 13/10/2015
-1.13| The initial severity of violation should be "Undetermined"|  | 1 | 13/10/2015
-1.14| Application should assess the severity of the violation if the violation has dynamic quantifiable areas and those are provided by any authenticated user(such as width,slope,height)|  | 1 | 13/10/2015
-1.15| Authenticated user should have right to cast vote in order to assess the severity of the violation |  | 1 | 13/10/2015
+1.8| There should be status of every violation named as "Active" and "Solved".|  | 1 | 13/10/2015
+1.9| The initial status of violation should be "Active".|  | 1 | 13/10/2015
+1.10| Authenticated user should provide inputs when he/she creates a violation.|  | 1 | 13/10/2015
+1.11| According to violation type, violation fields should be changed dynamically.|  | 1 | 13/10/2015
+1.12| There should be severity for every type of violation represented as Low, Medium, High Critical and Undetermined.|  | 1 | 13/10/2015
+1.13| The initial severity of violation should be "Undetermined".|  | 1 | 13/10/2015
+1.14| Application should assess the severity of the violation if the violation has dynamic quantifiable areas and those are provided by any authenticated user(such as width,slope,height).|  | 1 | 13/10/2015
+1.15| Authenticated user should have right to cast vote in order to assess the severity of the violation.|  | 1 | 13/10/2015
 1.16|  The actual severity of the violation should be the average of the severity calculated by the application and assessed by the authenticated users.|  | 1 | 13/10/2015
-1.17| Authenticated user and visitors  should view the reports as follows |  | 1 | 13/10/2015
-1.17.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.17.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements)  |  | 1 | 13/10/2015
-1.17.3| Authenticated user and visitors  should group violations according to their "Staus"  |  | 1 | 13/10/2015
-1.17.4| Authenticated user and visitors  should group violations according to their "Location"  |  | 1 |13/10/2015
-1.18| Authenticated user should report abuse |  | 1 | 13/10/2015
-1.19| Authenticated user should comment on violation |  | 1 | 13/10/2015
-1.20| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link  |  | 1 | 13/10/2015
-1.21| Adminstrator should edit violations, ban users and list abuses grouped by "Date","Username"  |  | 1 | 13/10/2015
+1.17| Authenticated user and visitors  should view the reports as follows;|  | 1 | 13/10/2015
+1.17.1| Authenticated user and visitors  should group violations according to their "Main Section"(referred at Violation Specific Requirements).|  | 1 | 13/10/2015
+1.17.2| Authenticated user and visitors  should group violations according to their "Sub Section"(referred at Violation Specific Requirements).|  | 1 | 13/10/2015
+1.17.3| Authenticated user and visitors  should group violations according to their "Staus".|  | 1 | 13/10/2015
+1.17.4| Authenticated user and visitors  should group violations according to their "Location".|  | 1 |13/10/2015
+1.17.5| Mobile application should have an option to view nearby violations.|  | 1 |13/10/2015
+1.18| Authenticated user should report abuse.|  | 1 | 13/10/2015
+1.19| Authenticated user should comment on violation.|  | 1 | 13/10/2015
+1.20| Authenticated user should view their previous comments and edits by clicking "My Previous Messages" link.|  | 1 | 13/10/2015
+1.21| Administrator should edit violations, ban users and list abuses grouped by "Date","Username".|  | 1 | 13/10/2015
 
 ### 2. Violation Specific Requirements 
 Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
-2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones | 2 | 13/10/2015
-2.1| Authenticated user should create Pavement Ramp Violations| Main Section [Pavement Ramp Violations] | 1 | 13/10/2015
+2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones.| 2 | 13/10/2015
+2.1| Authenticated user should create Pavement Ramp Violations.| Main Section [Pavement Ramp Violations] | 1 | 13/10/2015
 2.1.1| Authenticated user should create the violation if the ramp's slope exceeds the maximum limit.| Sub Section [Ramp's slope[1]] | 1 | 13/10/2015
 2.1.2| Authenticated user should create the violation if the ramp's width is below minimum limit.| Sub Section [Ramp's width[1]] | 1 | 13/10/2015
-2.1.3| Authenticated user should create the violation if ramp's surface is non standard. | Sub Section [Ramp's surface[1]] | 1 | 13/10/2015
+2.1.3| Authenticated user should create the violation if ramp's surface is non standard.| Sub Section [Ramp's surface[1]] | 1 | 13/10/2015
 2.1.4| Authenticated user should create the violation if there are any obstacle on/around the ramp.| Sub Section [Obstacle] | 1 | 13/10/2015
 2.1.5| Authenticated user should create the violation if there is not any shelf at the beggining or the end of the ramp.| Sub Section [Shelf] | 1 | 13/10/2015
-2.2| Authenticated user should create Architectural Violations| Main Section [Architectural Violations] | 1 | 13/10/2015
-2.2.1| Authenticated user should create the violation if there is any level difference that makes the pedestrian way hard or impossible to follow   | Sub Section [Level differences] | 1 | 13/10/2015
-2.2.2| Authenticated user should create the violation if there is any water grating that makes the pedestrian way hard or impossible to follow   | Sub Section [Water grating] | 1 | 13/10/2015
-2.2.3| Authenticated user should create the violation if there is any obstacle  that makes the pedestrian way hard or impossible to follow   | Sub Section [Obstacle] | 1 | 13/10/2015
-2.2.3| Authenticated user should create the violation if the pedestrian way's surface is non standard. | Sub Section [Surface] | 1 | 13/10/2015
+2.2| Authenticated user should create Architectural Violations.| Main Section [Architectural Violations] | 1 | 13/10/2015
+2.2.1| Authenticated user should create the violation if there is any level difference that makes the pedestrian way hard or impossible to follow.| Sub Section [Level differences] | 1 | 13/10/2015
+2.2.2| Authenticated user should create the violation if there is any water grating that makes the pedestrian way hard or impossible to follow.| Sub Section [Water grating] | 1 | 13/10/2015
+2.2.3| Authenticated user should create the violation if there is any obstacle  that makes the pedestrian way hard or impossible to follow.| Sub Section [Obstacle] | 1 | 13/10/2015
+2.2.3| Authenticated user should create the violation if the pedestrian way's surface is non standard.| Sub Section [Surface] | 1 | 13/10/2015
 2.3| Authenticated user should create Car Parking Area Violations| Main Section [Car Parking Area Violations] | 1 | 13/10/2015
 2.3.1| Authenticated user should create the violation if the car parking slots number is under the minimum capacity.| Sub Section [Capacity[1]] | 1 | 13/10/2015
 2.3.2| Authenticated user should create the violation if the car parking slots are far away from the main entrance of building.| Sub Section [Distance[1]] | 1 | 13/10/2015
@@ -66,31 +67,31 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
 2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 13/10/2015
-2.5| Authenticated user should create Street Decoration Violations| Main Section [Street Decoration Violations] | 1 | 13/10/2015
-2.5.1| Authenticated user should create the violation if the signboard is not standard| Sub Section [Signboard[1]] | 1 | 13/10/2015
+2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
+2.5.1| Authenticated user should create the violation if the signboard is not standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
 2.5.2| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
-2.6| Authenticated user should create Building Reachability Violations | Main Section [Building Reachability Violations] | 1 | 13/10/2015
-2.6.1| Authenticated user should create the violation if the entrance hasn't any distinctive sign or colour  | Sub Section [Entrance Distinction] | 1 | 13/10/2015
-2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists  | Sub Section [Ramp[1]] | 1 | 13/10/2015
-2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists  | Sub Section [Stairway[1]] | 1 | 13/10/2015
-2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists  | Sub Section [Safety Rail[1]] | 1 | 13/10/2015
-2.7| Authenticated user should create Building Element Violations | Main Section [Building Element Violations] | 1 | 13/10/2015
-2.7.1| Authenticated user should create the violation if there is any stoop at gate/door| Sub Section [Stoop] | 1 | 13/10/2015
-2.7.2| Authenticated user should create the violation if the  door is non standard  | Sub Section [Door[1]] | 1 | 13/10/2015
-2.7.3| Authenticated user should create the violation if the reception area is non standard  | Sub Section [Reception Area[1]] | 1 | 13/10/2015
-2.7.4| Authenticated user should create the violation if the corridor is non standard  | Sub Section [Corridor[1]] | 1 | 13/10/2015
-2.7.5| Authenticated user should create the violation if the elevator is non in terms of area and element positions| Sub Section [Elevator Area and Element[1]] | 1 | 13/10/2015
-2.7.6| Authenticated user should create the violation if the stairway is non standard  | Sub Section [Stairway [1]] | 1 | 13/10/2015
-2.7.8| Authenticated user should create the violation if the WC is non standard  | Sub Section [WC[1]] | 1 | 13/10/2015
-2.7.9| Authenticated user should create the violation if the ramp is non standard or doesn't exists  | Sub Section [Ramp[1]] | 1 | 13/10/2015
-2.7.10| Authenticated user should create the violation if the elevator is non in terms of voiced warning | Sub Section [Elevator Voiced Warning[1]] | 1 | 13/10/2015
+2.6| Authenticated user should create Building Reachability Violations.| Main Section [Building Reachability Violations] | 1 | 13/10/2015
+2.6.1| Authenticated user should create the violation if the entrance hasn't any distinctive sign or colour.| Sub Section [Entrance Distinction] | 1 | 13/10/2015
+2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
+2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists.| Sub Section [Stairway[1]] | 1 | 13/10/2015
+2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists.| Sub Section [Safety Rail[1]] | 1 | 13/10/2015
+2.7| Authenticated user should create Building Element Violations.| Main Section [Building Element Violations] | 1 | 13/10/2015
+2.7.1| Authenticated user should create the violation if there is any stoop at gate/door.| Sub Section [Stoop] | 1 | 13/10/2015
+2.7.2| Authenticated user should create the violation if the  door is non standard.| Sub Section [Door[1]] | 1 | 13/10/2015
+2.7.3| Authenticated user should create the violation if the reception area is non standard.| Sub Section [Reception Area[1]] | 1 | 13/10/2015
+2.7.4| Authenticated user should create the violation if the corridor is non standard.| Sub Section [Corridor[1]] | 1 | 13/10/2015
+2.7.5| Authenticated user should create the violation if the elevator is non in terms of area and element positions.| Sub Section [Elevator Area and Element[1]] | 1 | 13/10/2015
+2.7.6| Authenticated user should create the violation if the stairway is non standard.| Sub Section [Stairway [1]] | 1 | 13/10/2015
+2.7.8| Authenticated user should create the violation if the WC is non standard.| Sub Section [WC[1]] | 1 | 13/10/2015
+2.7.9| Authenticated user should create the violation if the ramp is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
+2.7.10| Authenticated user should create the violation if the elevator is non in terms of voiced warning.| Sub Section [Elevator Voiced Warning[1]] | 1 | 13/10/2015
 2.8| Authenticated user should create Lightning Violations| Main Section [Lightning Violations] | 1 | 13/10/2015
-2.8.1| Authenticated user should create the violation if the building wall or floor is bright | Sub Section [Bright] | 1 | 13/10/2015
-2.8.2| Authenticated user should create the violation if lightning is heterogeneous  | Sub Section [Heterogeneous  ] | 1 | 13/10/2015
-2.9| Authenticated user should create Elements Colour Violations| Main Section [Elements Colour Violations] | 1 | 13/10/2015
-2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on. | Sub Section [Non Standard] | 1 | 13/10/2015
-2.10| Authenticated user should create Switch and Plug Violations| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
-2.10.1| Authenticated user should create the violation if switch or plug is non standart| Sub Section [Non Standard] | 1 | 13/10/2015
+2.8.1| Authenticated user should create the violation if the building wall or floor is bright.| Sub Section [Bright] | 1 | 13/10/2015
+2.8.2| Authenticated user should create the violation if lightning is heterogeneous.| Sub Section [Heterogeneous  ] | 1 | 13/10/2015
+2.9| Authenticated user should create Elements Colour Violations.| Main Section [Elements Colour Violations] | 1 | 13/10/2015
+2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on.| Sub Section [Non Standard] | 1 | 13/10/2015
+2.10| Authenticated user should create Switch and Plug Violations.| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
+2.10.1| Authenticated user should create the violation if switch or plug is non standart.| Sub Section [Non Standard] | 1 | 13/10/2015
 ##Non Functional Requirements
 
 1. Platform should be Android application that supports Android 4.4(Kit Kat) and above
