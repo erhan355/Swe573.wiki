@@ -60,10 +60,18 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.2.2| Authenticated user should create the violation if there is any water grating that makes the pedestrian way hard or impossible to follow.| Sub Section [Water grating] | 1 | 13/10/2015
 2.2.3| Authenticated user should create the violation if there is any obstacle  that makes the pedestrian way hard or impossible to follow.| Sub Section [Obstacle] | 1 | 13/10/2015
 2.2.4| Authenticated user should create the violation if the pedestrian way's surface is non standard.| Sub Section [Surface] | 1 | 13/10/2015
+2.2.5| Authenticated user should create the violation if the street drain on pedestrian way has non standard gap.| Sub Section [Street drain] | 1 | 13/10/2015
 2.3| Authenticated user should create Car Parking Area Violations| Main Section [Car Parking Area Violations] | 1 | 13/10/2015
-2.3.1| Authenticated user should create the violation if the car parking slots number is under the minimum capacity.| Sub Section [Capacity[1]] | 1 | 13/10/2015
-2.3.2| Authenticated user should create the violation if the car parking slots are far away from the main entrance of building.| Sub Section [Distance[1]] | 1 | 13/10/2015
-2.3.3| Authenticated user should create the violation if the car parking slots are not standard one.| Sub Section [Non Standard[1]] | 1 | 13/10/2015
+2.3.1| Authenticated user should create the violation if the car parking slots number for employees of an existing Business Center is under the minimum capacity.| Sub Section [CapacityforEmployeeExistingBC[1]] | 1 | 13/10/2015
+2.3.2| Authenticated user should create the violation if the car parking slots number for visitors of an existing Business Center is under the minimum capacity.| Sub Section [CapacityforVisitorExistingBC[1]] | 1 | 13/10/2015
+2.3.3| Authenticated user should create the violation if the car parking slots number for employees of a new Business Center is under the minimum capacity.| Sub Section [CapacityforEmployeeNewBC[1]] | 1 | 13/10/2015
+2.3.4| Authenticated user should create the violation if the car parking slots number for visitors of a new Business Center is under the minimum capacity.| Sub Section [CapacityforVisitorNewBC[1]] | 1 | 13/10/2015
+2.3.5| Authenticated user should create the violation if the car parking slots number for employees of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforEmployeeExistingEC[1]] | 1 | 13/10/2015
+2.3.6| Authenticated user should create the violation if the car parking slots number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforVisitorExistingEC[1]] | 1 | 13/10/2015
+2.3.7| Authenticated user should create the violation if the car parking slots number for employees of a new Entertainment Center is under the minimum capacity.| Sub Section [CapacityforEmployeeNewEC[1]] | 1 | 13/10/2015
+2.3.8| Authenticated user should create the violation if the car parking slots number for visitors of a new Entertainment Center is under the minimum capacity.| Sub Section [CapacityforVisitorNewEC[1]] | 1 | 13/10/2015
+2.3.9| Authenticated user should create the violation if the car parking slots are far away from the main entrance of building.| Sub Section [Distance[1]] | 1 | 13/10/2015
+2.3.10| Authenticated user should create the violation if the car parking slots are not standard one.| Sub Section [Non Standard[1]] | 1 | 13/10/2015
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
 2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 13/10/2015
