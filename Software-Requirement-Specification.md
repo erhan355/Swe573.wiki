@@ -72,8 +72,9 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.3.8| Authenticated user should create the violation if the car parking slot number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforVisitorRSMP[1]] | 1 | 13/10/2015
 2.3.9| Authenticated user should create the violation if the car parking slot number for employees of an existing Temple parking is under the minimum capacity.| Sub Section [CapacityforEmployeeTemple[1]] | 1 | 13/10/2015
 2.3.10| Authenticated user should create the violation if the car parking slot number for visitors of an existing Temple  is under the minimum capacity.| Sub Section [CapacityforVisitorTemple[1]] | 1 | 13/10/2015
-2.3.11| Authenticated user should create the violation if the car parking slots are far away from the main entrance of building.| Sub Section [Distance[1]] | 1 | 13/10/2015
-2.3.12| Authenticated user should create the violation if the car parking slots are not standard one.| Sub Section [Non Standard[1]] | 1 | 13/10/2015
+2.3.11| Authenticated user should create the violation if the distance to main entrance is non standard| Sub Section [DistancetoMainEntrance[1]] | 1 | 13/10/2015
+2.3.12| Authenticated user should create the violation if the distance between car parking slots is non standard| Sub Section [DistancebetweenSlots[1]] | 1 | 13/10/2015
+2.3.13| Authenticated user should create the violation if the length of security zone is non standard| Sub Section [LengthofSecurityZone[1]] | 1 | 13/10/2015
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
 2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 13/10/2015
