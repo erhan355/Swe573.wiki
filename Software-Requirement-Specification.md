@@ -50,8 +50,8 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
 2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones.| 2 | 13/10/2015
 2.1| Authenticated user should create Pavement Ramp Violations.| Main Section [Pavement Ramp Violations] | 1 | 13/10/2015
-2.1.1| Authenticated user should create the violation if the ramp's slope exceeds the maximum limit.| Sub Section [Ramp's slope[1]] | 1 | 13/10/2015
-2.1.2| Authenticated user should create the violation if the ramp's width is below minimum limit.| Sub Section [Ramp's width[1]] | 1 | 13/10/2015
+2.1.1| Authenticated user should create the violation if the ramp's slope exceeds the maximum limit.| Sub Section [Ramp slope[1]] | 1 | 13/10/2015
+2.1.2| Authenticated user should create the violation if the ramp's width is below minimum limit.| Sub Section [Ramp width[1]] | 1 | 13/10/2015
 2.1.3| Authenticated user should create the violation if ramp's surface is non standard.| Sub Section [Ramp's surface[1]] | 1 | 13/10/2015
 2.1.4| Authenticated user should create the violation if there are any obstacle on/around the ramp.| Sub Section [Obstacle] | 1 | 13/10/2015
 2.1.5| Authenticated user should create the violation if there is not any shelf at the beggining or the end of the ramp.| Sub Section [Shelf] | 1 | 13/10/2015
@@ -62,36 +62,36 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.2.4| Authenticated user should create the violation if the pedestrian way's surface is non standard.| Sub Section [Surface] | 1 | 13/10/2015
 2.2.5| Authenticated user should create the violation if the street drain on pedestrian way has non standard gap.| Sub Section [Street drain] | 1 | 13/10/2015
 2.3| Authenticated user should create Car Parking Area Violations| Main Section [Car Parking Area Violations] | 1 | 13/10/2015
-2.3.1| Authenticated user should create the violation if the car parking slot number for employees of an existing Business Center is under the minimum capacity.| Sub Section [CapacityforEmployeeExistingBC[1]] | 1 | 13/10/2015
-2.3.2| Authenticated user should create the violation if the car parking slot number for visitors of an existing Business Center is under the minimum capacity.| Sub Section [CapacityforVisitorExistingBC[1]] | 1 | 13/10/2015
-2.3.3| Authenticated user should create the violation if the car parking slot number for employees of a new Business Center is under the minimum capacity.| Sub Section [CapacityforEmployeeNewBC[1]] | 1 | 13/10/2015
-2.3.4| Authenticated user should create the violation if the car parking slot number for visitors of a new Business Center is under the minimum capacity.| Sub Section [CapacityforVisitorNewBC[1]] | 1 | 13/10/2015
-2.3.5| Authenticated user should create the violation if the car parking slot number for employees of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforEmployeeEC[1]] | 1 | 13/10/2015
-2.3.6| Authenticated user should create the violation if the car parking slot number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforVisitorEC[1]] | 1 | 13/10/2015
-2.3.7| Authenticated user should create the violation if the car parking slot number for employees of an existing Rail Station, Metro parking is under the minimum capacity.| Sub Section [CapacityforEmployeeRSMP[1]] | 1 | 13/10/2015
-2.3.8| Authenticated user should create the violation if the car parking slot number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [CapacityforVisitorRSMP[1]] | 1 | 13/10/2015
-2.3.9| Authenticated user should create the violation if the car parking slot number for employees of an existing Temple parking is under the minimum capacity.| Sub Section [CapacityforEmployeeTemple[1]] | 1 | 13/10/2015
-2.3.10| Authenticated user should create the violation if the car parking slot number for visitors of an existing Temple  is under the minimum capacity.| Sub Section [CapacityforVisitorTemple[1]] | 1 | 13/10/2015
-2.3.11| Authenticated user should create the violation if the distance to main entrance is non standard| Sub Section [DistancetoMainEntrance[1]] | 1 | 13/10/2015
-2.3.12| Authenticated user should create the violation if the distance between car parking slots is non standard| Sub Section [DistancebetweenSlots[1]] | 1 | 13/10/2015
-2.3.13| Authenticated user should create the violation if the length of security zone is non standard| Sub Section [LengthofSecurityZone[1]] | 1 | 13/10/2015
+2.3.1| Authenticated user should create the violation if the car parking slot number for employees of an existing Business Center is under the minimum capacity.| Sub Section [Capacity for Employee at Existing BC[1]] | 1 | 13/10/2015
+2.3.2| Authenticated user should create the violation if the car parking slot number for visitors of an existing Business Center is under the minimum capacity.| Sub Section [Capacity for Visitor at Existing BC[1]] | 1 | 13/10/2015
+2.3.3| Authenticated user should create the violation if the car parking slot number for employees of a new Business Center is under the minimum capacity.| Sub Section [Capacity for Employee at New BC[1]] | 1 | 13/10/2015
+2.3.4| Authenticated user should create the violation if the car parking slot number for visitors of a new Business Center is under the minimum capacity.| Sub Section [Capacity for Visitor at New BC[1]] | 1 | 13/10/2015
+2.3.5| Authenticated user should create the violation if the car parking slot number for employees of an existing Entertainment Center is under the minimum capacity.| Sub Section [Capacity for Employee EC[1]] | 1 | 13/10/2015
+2.3.6| Authenticated user should create the violation if the car parking slot number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [Capacity for Visitor at EC[1]] | 1 | 13/10/2015
+2.3.7| Authenticated user should create the violation if the car parking slot number for employees of an existing Rail Station, Metro parking is under the minimum capacity.| Sub Section [Capacity for Employee at RSMP[1]] | 1 | 13/10/2015
+2.3.8| Authenticated user should create the violation if the car parking slot number for visitors of an existing Entertainment Center is under the minimum capacity.| Sub Section [Capacity for Visitor at RSMP[1]] | 1 | 13/10/2015
+2.3.9| Authenticated user should create the violation if the car parking slot number for employees of an existing Temple parking is under the minimum capacity.| Sub Section [Capacity for Employee at Temple[1]] | 1 | 13/10/2015
+2.3.10| Authenticated user should create the violation if the car parking slot number for visitors of an existing Temple  is under the minimum capacity.| Sub Section [Capacity for Visitor at Temple[1]] | 1 | 13/10/2015
+2.3.11| Authenticated user should create the violation if the distance to main entrance is non standard| Sub Section [Distance to Main Entrance[1]] | 1 | 13/10/2015
+2.3.12| Authenticated user should create the violation if the distance between car parking slots is non standard| Sub Section [Distance between Slots[1]] | 1 | 13/10/2015
+2.3.13| Authenticated user should create the violation if the length of security zone is non standard| Sub Section [Length of SecurityZone[1]] | 1 | 13/10/2015
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
-2.4.2| Authenticated user should create the violation if the inner city bus station's back end distance to facade is non standard.| Sub Section [InnerBEDtoFacade[1]] | 1 | 13/10/2015
-2.4.3| Authenticated user should create the violation if the inner city bus station's back end distance to road is non standard.| Sub Section [InnerBEDtoRoad[1]] | 1 | 13/10/2015
-2.4.4| Authenticated user should create the violation if the country bus station's back end distance to green belt is non standard.| Sub Section [CountryBEDtoGreenBelt[1]] | 1 | 13/10/2015
-2.4.5| Authenticated user should create the violation if the country bus station's back end distance to road is non standard.| Sub Section [CountryBEDtoRoad[1]] | 1 | 13/10/2015
-2.4.6| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [NoRamp[1]] | 1 | 13/10/2015
-2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard.| Sub Section  [RampWidth[1]] | 1 | 13/10/2015
-2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [NoTextured-surface[1]] | 1 | 13/10/2015
-2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [PedestrianWalkWidth[1]] | 1 | 13/10/2015
+2.4.2| Authenticated user should create the violation if the inner city bus station's back end distance to facade is non standard.| Sub Section [InnerBED to Facade[1]] | 1 | 13/10/2015
+2.4.3| Authenticated user should create the violation if the inner city bus station's back end distance to road is non standard.| Sub Section [InnerBED to Road[1]] | 1 | 13/10/2015
+2.4.4| Authenticated user should create the violation if the country bus station's back end distance to green belt is non standard.| Sub Section [Country BED to GreenBelt[1]] | 1 | 13/10/2015
+2.4.5| Authenticated user should create the violation if the country bus station's back end distance to road is non standard.| Sub Section [Country BED to Road[1]] | 1 | 13/10/2015
+2.4.6| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [No Ramp[1]] | 1 | 13/10/2015
+2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard.| Sub Section  [Ramp Width[1]] | 1 | 13/10/2015
+2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [No Textured-surface[1]] | 1 | 13/10/2015
+2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [Pedestrian Walk Width[1]] | 1 | 13/10/2015
 2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
 2.5.1| Authenticated user should create the violation if the signboard height is non standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
-2.5.2| Authenticated user should create the violation if the ring,card reader or diaphone height is non standard.| Sub Section [RCRDHeight[1]] | 1 | 13/10/2015
+2.5.2| Authenticated user should create the violation if the ring,card reader or diaphone height is non standard.| Sub Section [RCRD Height[1]] | 1 | 13/10/2015
 2.5.3| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
-2.5.4| Authenticated user should create the violation if garbage can minimum height is non standard| Sub Section [GarbageCanHeight] | 1 | 13/10/2015
-2.5.5| Authenticated user should create the violation if bench minimum height is non standard| Sub Section [BenchHeight] | 1 | 13/10/2015
-2.5.6| Authenticated user should create the violation if bicycle park slot minimum height is non standard| Sub Section [BPSlotHeight] | 1 | 13/10/2015
+2.5.4| Authenticated user should create the violation if garbage can minimum height is non standard| Sub Section [Garbage Can Height] | 1 | 13/10/2015
+2.5.5| Authenticated user should create the violation if bench minimum height is non standard| Sub Section [Bench Height] | 1 | 13/10/2015
+2.5.6| Authenticated user should create the violation if bicycle park slot minimum height is non standard| Sub Section [BP Slot Height] | 1 | 13/10/2015
 2.6| Authenticated user should create Building Reachability Violations.| Main Section [Building Reachability Violations] | 1 | 13/10/2015
 2.6.1| Authenticated user should create the violation if the entrance hasn't any distinctive sign or colour.| Sub Section [Entrance Distinction] | 1 | 13/10/2015
 2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
