@@ -97,6 +97,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
 2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists.| Sub Section [Stairway[1]] | 1 | 13/10/2015
 2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists.| Sub Section [Safety Rail[1]] | 1 | 13/10/2015
+2.6.5| Authenticated user should create the violation if the safety rail height is non standard| Sub Section [Safety Rail Height[1]] | 1 | 13/10/2015
 2.7| Authenticated user should create Building Element Violations.| Main Section [Building Element Violations] | 1 | 13/10/2015
 2.7.1| Authenticated user should create the violation if there is any stoop at gate/door.| Sub Section [Stoop] | 1 | 13/10/2015
 2.7.2| Authenticated user should create the violation if the  door is non standard.| Sub Section [Door[1]] | 1 | 13/10/2015
@@ -128,7 +129,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ![Use Case 2](http://i68.tinypic.com/xf92u0.jpg).
 
 ##Design Constraints
-###Storage Space
+###Android Application Storage Space
 
 * SCALE: The application’s need of hard drive space.
 * METER: MB.
@@ -137,7 +138,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 * WISH: No more than 10 MB.
 * MB: DEFINED: Megabyte
 
-### Application memory usage
+### Android Application memory usage
 
 * SCALE: The amount of Operating System Memory occupied by the application.
 * METER: Observations done from the performance log during testing
