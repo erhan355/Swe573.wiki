@@ -86,8 +86,12 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [NoTextured-surface[1]] | 1 | 13/10/2015
 2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [PedestrianWalkWidth[1]] | 1 | 13/10/2015
 2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
-2.5.1| Authenticated user should create the violation if the signboard is not standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
-2.5.2| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
+2.5.1| Authenticated user should create the violation if the signboard height is non standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
+2.5.2| Authenticated user should create the violation if the ring,card reader or diaphone height is non standard.| Sub Section [RCRDHeight[1]] | 1 | 13/10/2015
+2.5.3| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
+2.5.4| Authenticated user should create the violation if garbage can minimum height is non standard| Sub Section [GarbageCanHeight] | 1 | 13/10/2015
+2.5.5| Authenticated user should create the violation if bench minimum height is non standard| Sub Section [BenchHeight] | 1 | 13/10/2015
+2.5.6| Authenticated user should create the violation if bicycle park slot minimum height is non standard| Sub Section [BPSlotHeight] | 1 | 13/10/2015
 2.6| Authenticated user should create Building Reachability Violations.| Main Section [Building Reachability Violations] | 1 | 13/10/2015
 2.6.1| Authenticated user should create the violation if the entrance hasn't any distinctive sign or colour.| Sub Section [Entrance Distinction] | 1 | 13/10/2015
 2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
