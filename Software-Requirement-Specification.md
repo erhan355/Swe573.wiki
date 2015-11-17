@@ -82,9 +82,9 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.4.4| Authenticated user should create the violation if the country bus station's back end distance to green belt is non standard.| Sub Section [CountryBEDtoGreenBelt[1]] | 1 | 13/10/2015
 2.4.5| Authenticated user should create the violation if the country bus station's back end distance to road is non standard.| Sub Section [CountryBEDtoRoad[1]] | 1 | 13/10/2015
 2.4.6| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [NoRamp[1]] | 1 | 13/10/2015
-2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard [RampWidth[1]] | 1 | 13/10/2015
-2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface [NoTextured-surface[1]] | 1 | 13/10/2015
-2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard [NoTextured-surface[1]] | 1 | 13/10/2015
+2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard.| Sub Section  [RampWidth[1]] | 1 | 13/10/2015
+2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [NoTextured-surface[1]] | 1 | 13/10/2015
+2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [PedestrianWalkWidth[1]] | 1 | 13/10/2015
 2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
 2.5.1| Authenticated user should create the violation if the signboard is not standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
 2.5.2| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
