@@ -77,7 +77,14 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.3.13| Authenticated user should create the violation if the length of security zone is non standard| Sub Section [LengthofSecurityZone[1]] | 1 | 13/10/2015
 2.4| Authenticated user should create Bus Station Violations| Main Section [Bus Station Violations] | 1 | 13/10/2015
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
-2.4.2| Authenticated user should create the violation if the bus station is not standard one.| Sub Section [Non Standard Bus Station[1]] | 1 | 13/10/2015
+2.4.2| Authenticated user should create the violation if the inner city bus station's back end distance to facade is non standard.| Sub Section [InnerBEDtoFacade[1]] | 1 | 13/10/2015
+2.4.3| Authenticated user should create the violation if the inner city bus station's back end distance to road is non standard.| Sub Section [InnerBEDtoRoad[1]] | 1 | 13/10/2015
+2.4.4| Authenticated user should create the violation if the country bus station's back end distance to green belt is non standard.| Sub Section [CountryBEDtoGreenBelt[1]] | 1 | 13/10/2015
+2.4.5| Authenticated user should create the violation if the country bus station's back end distance to road is non standard.| Sub Section [CountryBEDtoRoad[1]] | 1 | 13/10/2015
+2.4.6| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [NoRamp[1]] | 1 | 13/10/2015
+2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard [RampWidth[1]] | 1 | 13/10/2015
+2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface [NoTextured-surface[1]] | 1 | 13/10/2015
+
 2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
 2.5.1| Authenticated user should create the violation if the signboard is not standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
 2.5.2| Authenticated user should create the violation if there is any obstacle on the pedestrian way such as trash box,banks,low barriers and so on.| Sub Section [Obstacle] | 1 | 13/10/2015
