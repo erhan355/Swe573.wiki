@@ -183,3 +183,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 #### List Violation
 
 ![List](http://i66.tinypic.com/2uesd8x.png).
+
+### Web Application Mockups
+
+The user interface of the web application will be the same as shown above. 
