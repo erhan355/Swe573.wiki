@@ -149,4 +149,32 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 * WISH: No more than 10 MB.
 * MB: DEFINED: Megabyte
 
-##Mock Ups
+##Mockups
+
+### Android Application Mockups
+
+#### Login
+
+![Login](http://i67.tinypic.com/nl95zp.png).
+
+#### Register
+
+![Register](http://i67.tinypic.com/rbjude.png).
+
+#### Forgot Password
+
+![Forgot Password](http://i64.tinypic.com/x4hs05.png).
+
+#### Create Violation
+
+![Create Violation](http://i68.tinypic.com/2vmak8x.png).
+
+
+#### Edit&Comment Violation
+
+![Edit&Comment](http://i66.tinypic.com/2vkcbhj.png).
+
+
+#### List Violation
+
+![List](http://i66.tinypic.com/2uesd8x.png).
