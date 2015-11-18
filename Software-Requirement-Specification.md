@@ -112,11 +112,11 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.7.10| Authenticated user should create the violation if the elevator is non in terms of voiced warning.| Sub Section [Elevator Voiced Warning[1]] | 1 | 13/10/2015
 2.8| Authenticated user should create Lightning Violations| Main Section [Lightning Violations] | 1 | 13/10/2015
 2.8.1| Authenticated user should create the violation if the building wall or floor is bright.| Sub Section [Bright] | 1 | 13/10/2015
-2.8.2| Authenticated user should create the violation if lightning is heterogeneous.| Sub Section [Heterogeneous  ] | 1 | 13/10/2015
+2.8.2| Authenticated user should create the violation if lightning is heterogeneous.| Sub Section [Heterogeneous] | 1 | 13/10/2015
 2.9| Authenticated user should create Elements Colour Violations.| Main Section [Elements Colour Violations] | 1 | 13/10/2015
-2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on.| Sub Section [Non Standard] | 1 | 13/10/2015
-2.10| Authenticated user should create Switch and Plug Violations.| Main Section [Switch and Plug Violations] | 1 | 13/10/2015
-2.10.1| Authenticated user should create the violation if switch or plug is non standart.| Sub Section [Non Standard] | 1 | 13/10/2015
+2.9.1| Authenticated user should create the violation if colour tone isn't distinctive on doors,stair end points,switches,health equipment and so on.| Sub Section [Non Standard Colour] | 1 | 13/10/2015
+2.10| Authenticated user should create Switch and Plug Violations.| Main Section [Switch or Plug Violations] | 1 | 13/10/2015
+2.10.1| Authenticated user should create the violation if switch or plug is non standard.| Sub Section [Non Standard Switch or Plug] | 1 | 13/10/2015
 2.11| Authenticated user should create Other Violations.| Main Section [Other Violations] | 1 | 13/10/2015
 ##Non Functional Requirements
 
