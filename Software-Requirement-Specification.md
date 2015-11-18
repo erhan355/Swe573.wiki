@@ -50,11 +50,11 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ----|-----------|--------|--------|---------
 2| Any share of accessibility violation should include a violation photo,description, geolocation .| It is valid for all violation types except sound related ones.| 2 | 13/10/2015
 2.1| Authenticated user should create Pavement Ramp Violations.| Main Section [Pavement Ramp Violations] | 1 | 13/10/2015
-2.1.1| Authenticated user should create the violation if the ramp's slope exceeds the maximum limit.| Sub Section [Ramp slope[1]] | 1 | 13/10/2015
-2.1.2| Authenticated user should create the violation if the ramp's width is below minimum limit.| Sub Section [Ramp width[1]] | 1 | 13/10/2015
-2.1.3| Authenticated user should create the violation if ramp's surface is non standard.| Sub Section [Ramp's surface[1]] | 1 | 13/10/2015
+2.1.1| Authenticated user should create the violation if the ramp slope exceeds the maximum limit.| Sub Section [Ramp Slope[1]] | 1 | 13/10/2015
+2.1.2| Authenticated user should create the violation if the ramp width is below minimum limit.| Sub Section [Ramp Width[1]] | 1 | 13/10/2015
+2.1.3| Authenticated user should create the violation if ramp surface is non standard.| Sub Section [Ramp Surface[1]] | 1 | 13/10/2015
 2.1.4| Authenticated user should create the violation if there are any obstacle on/around the ramp.| Sub Section [Obstacle] | 1 | 13/10/2015
-2.1.5| Authenticated user should create the violation if there is not any shelf at the beggining or the end of the ramp.| Sub Section [Shelf] | 1 | 13/10/2015
+2.1.5| Authenticated user should create the violation if there is not any shelf at the beginning or the end of the ramp.| Sub Section [Shelf] | 1 | 13/10/2015
 2.2| Authenticated user should create Architectural Violations.| Main Section [Architectural Violations] | 1 | 13/10/2015
 2.2.1| Authenticated user should create the violation if there is any level difference that makes the pedestrian way hard or impossible to follow.| Sub Section [Level differences] | 1 | 13/10/2015
 2.2.2| Authenticated user should create the violation if there is any water grating that makes the pedestrian way hard or impossible to follow.| Sub Section [Water grating] | 1 | 13/10/2015
@@ -79,12 +79,11 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.4.1| Authenticated user should create the violation if the bus is not standard one.| Sub Section [Non Standard Bus[1]] | 1 | 13/10/2015
 2.4.2| Authenticated user should create the violation if the inner city bus station's back end distance to facade is non standard.| Sub Section [InnerBED to Facade[1]] | 1 | 13/10/2015
 2.4.3| Authenticated user should create the violation if the inner city bus station's back end distance to road is non standard.| Sub Section [InnerBED to Road[1]] | 1 | 13/10/2015
-2.4.4| Authenticated user should create the violation if the country bus station's back end distance to green belt is non standard.| Sub Section [Country BED to GreenBelt[1]] | 1 | 13/10/2015
-2.4.5| Authenticated user should create the violation if the country bus station's back end distance to road is non standard.| Sub Section [Country BED to Road[1]] | 1 | 13/10/2015
-2.4.6| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [No Ramp[1]] | 1 | 13/10/2015
-2.4.7| Authenticated user should create the violation if the country bus station's ramp width is non standard.| Sub Section  [Ramp Width[1]] | 1 | 13/10/2015
-2.4.8| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [No Textured-surface[1]] | 1 | 13/10/2015
-2.4.9| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [Pedestrian Walk Width[1]] | 1 | 13/10/2015
+2.4.4| Authenticated user should create the violation if the inner city bus station's front end distance to green belt is non standard.| Sub Section [InnerFED to GreenBelt[1]] | 1 | 13/10/2015
+2.4.5| Authenticated user should create the violation if the country bus station has no ramp.| Sub Section [No Ramp[1]] | 1 | 13/10/2015
+2.4.6| Authenticated user should create the violation if the country bus station's ramp width is non standard.| Sub Section  [Ramp Width[1]] | 1 | 13/10/2015
+2.4.7| Authenticated user should create the violation if the country bus station's ramp has no textured-surface.| Sub Section [No Textured-surface[1]] | 1 | 13/10/2015
+2.4.8| Authenticated user should create the violation if the pedestrian walk area width in that is front of the country bus station is non standard.| Sub Section [Pedestrian Walk Width[1]] | 1 | 13/10/2015
 2.5| Authenticated user should create Street Decoration Violations.| Main Section [Street Decoration Violations] | 1 | 13/10/2015
 2.5.1| Authenticated user should create the violation if the signboard height is non standard.| Sub Section [Signboard[1]] | 1 | 13/10/2015
 2.5.2| Authenticated user should create the violation if the ring,card reader or diaphone height is non standard.| Sub Section [RCRD Height[1]] | 1 | 13/10/2015
@@ -94,10 +93,13 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.5.6| Authenticated user should create the violation if bicycle park slot minimum height is non standard| Sub Section [BP Slot Height] | 1 | 13/10/2015
 2.6| Authenticated user should create Building Reachability Violations.| Main Section [Building Reachability Violations] | 1 | 13/10/2015
 2.6.1| Authenticated user should create the violation if the entrance hasn't any distinctive sign or colour.| Sub Section [Entrance Distinction] | 1 | 13/10/2015
-2.6.2| Authenticated user should create the violation if the ramp placed at the entrance is non standard or doesn't exists.| Sub Section [Ramp[1]] | 1 | 13/10/2015
-2.6.3| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists.| Sub Section [Stairway[1]] | 1 | 13/10/2015
-2.6.4| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp is non standard or doesn't exists.| Sub Section [Safety Rail[1]] | 1 | 13/10/2015
-2.6.5| Authenticated user should create the violation if the safety rail height is non standard| Sub Section [Safety Rail Height[1]] | 1 | 13/10/2015
+2.6.2| Authenticated user should create the violation if  the ramp, placed at the entrance, has a slope that exceeds the maximum limit.| Sub Section [Ramp Slope[1]] | 1 | 13/10/2015
+2.6.3| Authenticated user should create the violation if  the ramp , placed at the entrance, has a width that is below minimum limit.| Sub Section [Ramp Width[1]] | 1 | 13/10/2015
+2.6.4| Authenticated user should create the violation if  the ramp, placed at the entrance, has a surface that is non standard.| Sub Section [Ramp Surface[1]] | 1 | 13/10/2015
+2.6.5| Authenticated user should create the violation if the stairway placed at the entrance is non standard or doesn't exists.| Sub Section [Stairway[1]] | 1 | 13/10/2015
+2.6.6| Authenticated user should create the violation if the any of safety rails placed at the stairway or ramp  doesn't exists.| Sub Section [No Safety Rail[1]] | 1 | 13/10/2015
+2.6.7| Authenticated user should create the violation if the safety rail,placed at the stairway or ramp, has a  height that is non standard| Sub Section [Safety Rail Height[1]] | 1 | 13/10/2015
+2.6.8| Authenticated user should create the violation if the safety rail,placed at the stairway or ramp, has a  width that is non standard| Sub Section [Safety Rail Width[1]] | 1 | 13/10/2015
 2.7| Authenticated user should create Building Element Violations.| Main Section [Building Element Violations] | 1 | 13/10/2015
 2.7.1| Authenticated user should create the violation if there is any stoop at gate/door.| Sub Section [Stoop] | 1 | 13/10/2015
 2.7.2| Authenticated user should create the violation if the  door is non standard.| Sub Section [Door[1]] | 1 | 13/10/2015
