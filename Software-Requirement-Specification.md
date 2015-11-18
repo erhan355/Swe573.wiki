@@ -140,7 +140,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 * WISH: No more than 10 MB.
 * MB: DEFINED: Megabyte
 
-### Android Application memory usage
+### Android Application Memory Usage
 
 * SCALE: The amount of Operating System Memory occupied by the application.
 * METER: Observations done from the performance log during testing
@@ -148,3 +148,5 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 * PLAN: No more than 16 MB.
 * WISH: No more than 10 MB.
 * MB: DEFINED: Megabyte
+
+##Mock Ups
