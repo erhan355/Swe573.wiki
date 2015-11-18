@@ -1,8 +1,8 @@
-Violation Assessment System Design
+## Violation Assessment System Design
+ 
+Main Section: Ramp Violation \[2.1\] (Refer to RSD)**
 
-**Main Section: Ramp Violation \[2.1\] (Refer to RSD)**
-
-**Sub Section: Slope \[2.1.1\] (Refer to RSD)**
+Sub Section: Slope \[2.1.1\] (Refer to RSD)**
 
 | Dynamical Input Name | Type  | Low Severity     | Medium Severity | High Severity  | Critical Severity |
 |----------------------|-------|------------------|-----------------|----------------|-------------------|
