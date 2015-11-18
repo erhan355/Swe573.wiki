@@ -128,7 +128,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ##Use Cases
 
 ![Use Case 1](http://i64.tinypic.com/2m4tah2.jpg).
-![Use Case 2](http://i68.tinypic.com/aytxf4.jpg).
+![Use Case 2](http://i64.tinypic.com/21o95yp.jpg).
 
 ##Design Constraints
 ###Android Application Storage Space
