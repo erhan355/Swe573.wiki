@@ -172,7 +172,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 #### Create Violation
 
 ![Create Violation Step1](http://i68.tinypic.com/2vmak8x.png).
-![Create Violation Step1](http://i67.tinypic.com/15x4ayb.png).
+![Create Violation Step2](http://i67.tinypic.com/15x4ayb.png).
 
 
 #### Edit&Comment Violation
@@ -186,4 +186,33 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 
 ### Web Application Mockups
 
-The user interface of the web application will be the same as shown above. 
+#### Login
+
+![Login](http://i65.tinypic.com/un0nc.png).
+
+#### Register
+
+![Register](http://i63.tinypic.com/fvfx8w.png).
+
+#### Forgot Password
+
+![Forgot Password](http://i66.tinypic.com/1z1e9o8.png).
+
+#### Update Profile
+
+![Update Profile](http://i67.tinypic.com/30lngp3.png).
+
+#### Create Violation
+
+![Create Violation Step1](http://i65.tinypic.com/21e0pwm.png).
+![Create Violation Step2](http://i67.tinypic.com/wv65xg.png).
+
+
+#### Edit&Comment Violation
+
+![Edit&Comment](http://i68.tinypic.com/16k25wh.png).
+
+
+#### List Violation
+
+![List](http://i66.tinypic.com/2uesd8x.png).
