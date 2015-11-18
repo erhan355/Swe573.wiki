@@ -18,6 +18,8 @@
 
 ##System Architecture
 
+![System Architecture](http://i63.tinypic.com/1624fgi.png).
+
 ##Constraints and Assumptions
 
 ## Violation Assessment System Design
