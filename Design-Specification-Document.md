@@ -82,7 +82,6 @@ Sub Section: Capacity for Visitor at Existing BC \[2.3.2\] (Refer to RSD)
 |-------------------------------------|-------|--------------|-----------------|---------------|-------------------|
 | Capacity for Visitor at Existing BC | Float | &lt;=%2      | &lt;=%1.7       | &lt;=%1.3     | &lt;=%1           |
 
-Note:
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
