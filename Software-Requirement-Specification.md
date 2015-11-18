@@ -163,7 +163,7 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 
 #### Forgot Password
 
-![Forgot Password](http://i64.tinypic.com/x4hs05.png).
+![Forgot Password](http://i67.tinypic.com/2r73l3t.png).
 
 #### Create Violation
 
