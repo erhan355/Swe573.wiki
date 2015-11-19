@@ -1,16 +1,21 @@
-##Introduction
-
-
 ##Purpose
 
-
-##Scope
+This document describes the conceptual design of the AVSP Project according
+to the document guidelines presented in the IEEE 1016-1998 Recommended Practice for
+Software Design Descriptions (SDD).
+The SDD shows how the software system will be structured to satisfy the requirements
+identified in the software requirements specification. It is a translation of requirements into a
+description of the software structure, software components, interfaces and data necessary for
+the implementation phase.
 
 
 ##Definitions
-
-
+* AVSP: Accessibility Violation Sharing Platform
+* WCF: Windows Communication Foundation (WCF) is a framework for building service-oriented applications.
 ##References
+
+IEEE, IEEE Std 1016-1998 Recommended Practice for Software Design Descriptions, 1998-
+09-23, The Institute of Electrical and Electronics Engineers, Inc., (IEEE )
 
 
 ##System Architecture
