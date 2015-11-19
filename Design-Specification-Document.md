@@ -12,7 +12,7 @@ the implementation phase.
 ##Definitions
 * AVSP: Accessibility Violation Sharing Platform
 * WCF: Windows Communication Foundation (WCF) is a framework for building service-oriented applications.
-
+* IIS: Internet Information Services is a web server software package designed for Windows Server
 ##References
 
 IEEE, IEEE Std 1016-1998 Recommended Practice for Software Design Descriptions, 1998-
