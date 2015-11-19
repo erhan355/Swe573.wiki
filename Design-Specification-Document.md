@@ -13,9 +13,6 @@
 ##References
 
 
-##Use Cases
-
-
 ##System Architecture
 
 ![System Architecture](http://i63.tinypic.com/1624fgi.png).
@@ -502,3 +499,12 @@ Sub Section: None (Refer to RSD)
 | Dynamical Input Name | Type | Low Severity                   | Medium Severity                | High Severity                  | Critical Severity              |
 |----------------------|------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
 |                      |      | Will only be assessed by users | Will only be assessed by users | Will only be assessed by users | Will only be assessed by users |
+
+## System Object Model
+
+![System Object Model](https://github.com/erhan355/Swe573/blob/master/Images/ClassDiagram.png).
+
+## System Data Model
+
+![System Object Model](https://github.com/erhan355/Swe573/blob/master/Images/DataDiagram.png).
+
