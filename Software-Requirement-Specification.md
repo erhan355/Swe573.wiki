@@ -4,8 +4,8 @@
 3. References
 4. Functional Requirements
 5. Functional Requirements
-5.1 General Requirements 
-5.2 Violation Specific Requirements 
+   * General Requirements 
+   * Violation Specific Requirements 
 6. Non Functional Requirements
 7. Use Cases
 8. Design Constraints
