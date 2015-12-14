@@ -57,7 +57,7 @@ Sub Section: Width \[2.1.2\] (Refer to RSD)
 
 Main Section: Ramp Violation \[2.1\] (Refer to RSD)
 
-Sub Section: Slope \[2.1.3\] (Refer to RSD)
+Sub Section: Surface\[2.1.3\] (Refer to RSD)
 
 | Dynamical Input Name | Type | Low Severity                   | Medium Severity                | High Severity                  | Critical Severity              |
 |----------------------|------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
