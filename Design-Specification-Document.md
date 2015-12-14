@@ -97,7 +97,7 @@ Sub Section: Surface \[2.2.4\] (Refer to RSD)
 
 Main Section: Architectural Violations \[2.2\] (Refer to RSD)
 
-Sub Section: Surface \[2.2.5\] (Refer to RSD)
+Sub Section: Street drain  \[2.2.5\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
