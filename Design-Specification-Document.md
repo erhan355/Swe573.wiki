@@ -494,7 +494,7 @@ Sub Section: Heterogeneous \[2.8.2\] (Refer to RSD)
 |----------------------|------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
 |                      |      | Will only be assessed by users | Will only be assessed by users | Will only be assessed by users | Will only be assessed by users |
 
-Main Section: Lightning Violations \[2.9\] (Refer to RSD)
+Main Section: Colour Violations \[2.9\] (Refer to RSD)
 
 Sub Section: Non Standard Colour \[2.9.1\] (Refer to RSD)
 
