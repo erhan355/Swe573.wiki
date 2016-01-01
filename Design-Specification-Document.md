@@ -53,7 +53,7 @@ Sub Section: Width \[2.1.2\] (Refer to RSD)
 
 | Dynamical Input Name | Type    | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|---------|--------------|-----------------|---------------|-------------------|
-| Width                | Integer | &lt;=915mm   | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
+| Width                | Integer | -   | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
 
 Main Section: Ramp Violation \[2.1\] (Refer to RSD)
 
