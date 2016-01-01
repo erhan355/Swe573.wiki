@@ -109,7 +109,7 @@ Sub Section: Capacity for Employee at Existing BC \[2.3.1\] (Refer to RSD)
 
 | Dynamical Input Name                 | Type    | Low Severity | Medium Severity | High Severity | Critical Severity |
 |--------------------------------------|---------|--------------|-----------------|---------------|-------------------|
-| Capacity for Employee at Existing BC | Integer |              | =2 person       | =3person      | &gt;=4 person     |
+| Capacity for Employee at Existing BC | Integer |  =1 person   | =2 person       | =3person      | &gt;=4 person     |
 
 Note: User provides missing slot number for disabled people
 
@@ -154,7 +154,7 @@ Sub Section: Capacity for Visitor at EC \[2.3.6\] (Refer to RSD)
 
 | Dynamical Input Name       | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Capacity for Visitor at EC | Float | &lt;=%6      | &lt;=%5         | &lt;=%4       | &lt;=%3           |
+| Capacity for Visitor at EC | Float |              | &lt;=%5         | &lt;=%4       | &lt;=%3           |
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
@@ -172,7 +172,7 @@ Sub Section: Capacity for Visitor at RSMP \[2.3.8\] (Refer to RSD)
 
 | Dynamical Input Name         | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |------------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Capacity for Visitor at RSMP | Float | &lt;=%8      | &lt;=%7         | &lt;=%6       | &lt;=%5           |
+| Capacity for Visitor at RSMP | Float |              | &lt;=%7         | &lt;=%6       | &lt;=%5           |
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
@@ -204,7 +204,7 @@ Sub Section: Distance between Slots \[2.3.12\] (Refer to RSD)
 
 | Dynamical Input Name   | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Distance between Slots | Float | &lt;=1.2 m   | &lt;=1.1m       | &lt;=1.0m     | &lt;=0.9 m        |
+| Distance between Slots | Float |              | &lt;=1.1m       | &lt;=1.0m     | &lt;=0.9 m        |
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
@@ -212,7 +212,7 @@ Sub Section: Length of SecurityZone \[2.3.13\] (Refer to RSD)
 
 | Dynamical Input Name   | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Length of SecurityZone | Float | &lt;=1.2 m   | &lt;=1.1m       | &lt;=1.0m     | &lt;=0.9 m        |
+| Length of SecurityZone | Float |              | &lt;=1.1m       | &lt;=1.0m     | &lt;=0.9 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -228,7 +228,7 @@ Sub Section: \[InnerBED to Facade \[2.4.2\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| InnerBED to Facade   | Float | &lt;=3.0 m   | &lt;=2.5 m      | &lt;=2.0 m    | &lt;=1.5 m        |
+| InnerBED to Facade   | Float |              | &lt;=2.5 m      | &lt;=2.0 m    | &lt;=1.5 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -236,7 +236,7 @@ Sub Section: \[InnerBED to Road \[2.4.3\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| InnerBED to Road     | Float | &lt;=3.0 m   | &lt;=2.5 m      | &lt;=2.0 m    | &lt;=1.5 m        |
+| InnerBED to Road     | Float |              | &lt;=2.5 m      | &lt;=2.0 m    | &lt;=1.5 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -244,7 +244,7 @@ Sub Section: \[InnerFED to GreenBelt \[2.4.4\] (Refer to RSD)
 
 | Dynamical Input Name  | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |-----------------------|-------|--------------|-----------------|---------------|-------------------|
-| InnerFED to GreenBelt | Float | &lt;=1.5 m   | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
+| InnerFED to GreenBelt | Float |              | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -252,7 +252,7 @@ Sub Section: \[InnerFED to GreenBelt \[2.4.4\] (Refer to RSD)
 
 | Dynamical Input Name  | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |-----------------------|-------|--------------|-----------------|---------------|-------------------|
-| InnerFED to GreenBelt | Float | &lt;=1.5 m   | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
+| InnerFED to GreenBelt | Float |              | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -268,7 +268,7 @@ Sub Section: Ramp Width \[2.4.6\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Ramp Width           | Float | &lt;=2 m     | &lt;=1.8 m      | &lt;=1.5 m    | &lt;=1.3 m        |
+| Ramp Width           | Float |              | &lt;=1.8 m      | &lt;=1.5 m    | &lt;=1.3 m        |
 
 Main Section: Bus Station Violations \[2.4\] (Refer to RSD)
 
@@ -284,7 +284,7 @@ Sub Section: Pedestrian Walk Width \[2.4.8\] (Refer to RSD)
 
 | Dynamical Input Name  | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |-----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Pedestrian Walk Width | Float | &lt;=1.5 m   | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
+| Pedestrian Walk Width | Float |              | &lt;=1.3 m      | &lt;=1.2 m    | &lt;=1.0 m        |
 
 Main Section: Street Decoration Violations \[2.5\] (Refer to RSD)
 
@@ -292,7 +292,7 @@ Sub Section: Signboard \[2.5.1\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Signboard            | Float | &lt;=2.3 m   | &lt;=2.2 m      | &lt;=2.1 m    | &lt;=2.0 m        |
+| Signboard            | Float |              | &lt;=2.2 m      | &lt;=2.1 m    | &lt;=2.0 m        |
 
 Main Section: Street Decoration Violations \[2.5\] (Refer to RSD)
 
@@ -316,7 +316,7 @@ Sub Section: Garbage Can Height \[2.5.4\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Garbage Can Height   | Float | &lt;=1.3 m   | &lt;=1.2 m      | &lt;=1.1 m    | &lt;=1.0 m        |
+| Garbage Can Height   | Float |              | &lt;=1.2 m      | &lt;=1.1 m    | &lt;=1.0 m        |
 
 Main Section: Street Decoration Violations \[2.5\] (Refer to RSD)
 
@@ -324,7 +324,7 @@ Sub Section: Garbage Can Height \[2.5.5\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Bench Height         | Float | &lt;=1.0 m   | &lt;=0.9 m      | &lt;=0.8 m    | &lt;=0.7 m        |
+| Bench Height         | Float |              | &lt;=0.9 m      | &lt;=0.8 m    | &lt;=0.7 m        |
 
 Main Section: Street Decoration Violations \[2.5\] (Refer to RSD)
 
@@ -332,7 +332,7 @@ Sub Section: BP Slot Height \[2.5.6\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Bench Height         | Float | &lt;=1.0 m   | &lt;=0.9 m      | &lt;=0.8 m    | &lt;=0.7 m        |
+| Bench Height         | Float |              | &lt;=0.9 m      | &lt;=0.8 m    | &lt;=0.7 m        |
 
 Main Section: Building Reachability Violations \[2.6\] (Refer to RSD)
 
@@ -356,7 +356,7 @@ Sub Section: Ramp Width \[2.6.3\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Ramp Width           | Float | &lt;=915mm   | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
+| Ramp Width           | Float |              | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
 
 Main Section: Building Reachability Violations \[2.6\] (Refer to RSD)
 
@@ -396,7 +396,7 @@ Sub Section: Safety Rail Width \[2.6.8\] (Refer to RSD)
 
 | Dynamical Input Name | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|-------|--------------|-----------------|---------------|-------------------|
-| Safety Rail Width    | Float | &lt;=1.5 m   | &lt;=1.4m       | &lt;=1.2m     | &lt;=1.0m         |
+| Safety Rail Width    | Float |              | &lt;=1.4m       | &lt;=1.2m     | &lt;=1.0m         |
 
 Main Section: Building Element Violations \[2.7\] (Refer to RSD)
 
