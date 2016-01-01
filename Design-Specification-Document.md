@@ -53,7 +53,7 @@ Sub Section: Width \[2.1.2\] (Refer to RSD)
 
 | Dynamical Input Name | Type    | Low Severity | Medium Severity | High Severity | Critical Severity |
 |----------------------|---------|--------------|-----------------|---------------|-------------------|
-| Width                | Integer | -   | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
+| Width                | Integer |              | &lt;=890mm      | &lt;=850mm    | &lt;=830mm        |
 
 Main Section: Ramp Violation \[2.1\] (Refer to RSD)
 
@@ -109,7 +109,7 @@ Sub Section: Capacity for Employee at Existing BC \[2.3.1\] (Refer to RSD)
 
 | Dynamical Input Name                 | Type    | Low Severity | Medium Severity | High Severity | Critical Severity |
 |--------------------------------------|---------|--------------|-----------------|---------------|-------------------|
-| Capacity for Employee at Existing BC | Integer | =1 person    | =2 person       | =3person      | &gt;=4 person     |
+| Capacity for Employee at Existing BC | Integer |              | =2 person       | =3person      | &gt;=4 person     |
 
 Note: User provides missing slot number for disabled people
 
@@ -119,7 +119,7 @@ Sub Section: Capacity for Visitor at Existing BC \[2.3.2\] (Refer to RSD)
 
 | Dynamical Input Name                | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |-------------------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Capacity for Visitor at Existing BC | Float | &lt;=%2      | &lt;=%1.7       | &lt;=%1.3     | &lt;=%1           |
+| Capacity for Visitor at Existing BC | Float |              | &lt;=%1.7       | &lt;=%1.3     | &lt;=%1           |
 
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
@@ -128,7 +128,7 @@ Sub Section: Capacity for Employee at New BC \[2.3.3\] (Refer to RSD)
 
 | Dynamical Input Name              | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |-----------------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Capacity for Employee at New BC\[ | Float | &lt;=%5      | &lt;=%4         | &lt;=%3       | &lt;=%2           |
+| Capacity for Employee at New BC\[ | Float |              | &lt;=%4         | &lt;=%3       | &lt;=%2           |
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
@@ -136,7 +136,7 @@ Sub Section: Capacity for Visitor at New BC \[2.3.4\] (Refer to RSD)
 
 | Dynamical Input Name           | Type  | Low Severity | Medium Severity | High Severity | Critical Severity |
 |--------------------------------|-------|--------------|-----------------|---------------|-------------------|
-| Capacity for Visitor at New BC | Float | &lt;=%5      | &lt;=%4         | &lt;=%3       | &lt;=%2           |
+| Capacity for Visitor at New BC | Float |              | &lt;=%4         | &lt;=%3       | &lt;=%2           |
 
 Main Section: Car Parking Area Violations \[2.3\] (Refer to RSD)
 
