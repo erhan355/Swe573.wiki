@@ -524,4 +524,4 @@ Sub Section: None (Refer to RSD)
 
 ## System Data Model
 
-![System Object Model](https://github.com/erhan355/Swe573/blob/master/Images/DataDiagram.png).
+![System Object Model](https://github.com/erhan355/Swe573/blob/master/Images/DatabaseDiagram.jpg).
