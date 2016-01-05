@@ -1,6 +1,6 @@
 #Project Risks
 
-* No prior Android development experience
+* No prior Responsive development experience
 * No prior IIS deployment experience
 * No prior Role Based Authentication mechanism development experience from scratch
 
@@ -14,7 +14,7 @@
 |5|Create class diagram|11-11-2015|M-5      |None|
 |6|Complete DSD|11-11-2015|M-6      |DSD|
 |7|Create Web Site with Basic Functionality |01-12-2015|M-7      |Web Site|
-|8|Create Android Project's login&logout component and main screen |08-12-2015|M-8      |Android Application|
-|9|Create Android Project's create violation and list violation components |15-12-2015|M-9      |Android Application|
-|9|Complete Web Site Development |22-12-2015|M-10      |Web Site|
-|9|Complete Android Development |29-11-2015|M-11      |Android Application|
+|8|Make website login/logout/register components responsive to work on Android/IOS  |08-12-2015|M-8      |Responsive Web|
+|9|Make website create/list/edit components responsive to work on Android/IOS |15-12-2015|M-9      |Responsive Web|
+|9|Complete Web Site Development(Backend) |22-12-2015|M-10      |Web Site|
+|9|Complete Whole Project |29-12-2015|M-11      |All Project|
