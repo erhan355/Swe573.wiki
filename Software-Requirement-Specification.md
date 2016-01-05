@@ -9,7 +9,7 @@
 6. Non Functional Requirements
 7. Use Cases
 8. Design Constraints
-9. Android Application Mockups
+9. Android/IOS(Responsive) Application Mockups
 10. Web Application Mockups
 
 
@@ -20,7 +20,7 @@ the purpose for this document is described and a list of abbreviations and defin
 ## Purpose
 The SRS contains the requirements for Accessibility Violation Sharing Platform (AVSP).Listed requirements, and only these, will be implemented in AVSP,according to their priorities.
 ## Scope
-The aim of the this project is to create an Android App and Web Application called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing/grouping violations.The application should run Android version 4.4 Kitkat and higher.The web part of the application is going to be "Asp.Net MVC 5" application. 
+The aim of the this project is to create an Responsive Application that boths works on mobile and web called,Accessibility Violation Sharing Platform (AVSP), which serves functionalities such as sharing accessibility problems/violations in a specified location ,editing existing problems,viewing/grouping violations.The application should run all Android versions and IOS.The  application is going to be "Asp.Net MVC 5 Responsive" application. 
 ##Definitions
 * AVSP: Accessibility Violation Sharing Platform
 * Visitor: It can be an unregistered person or registered but hasn't logged in yet.
@@ -135,9 +135,8 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 2.11| Authenticated user should create Other Violations.| Main Section [Other Violations] | 1 | 13/10/2015
 ##Non Functional Requirements
 
-1. Platform should be Android application that supports Android 4.4(Kit Kat) and above
-2. Development should be implemented by using Android Studio 1.4.1(For mobile application)
-3. Development should be implemented by Visual Studio 2015.(For web application)
+
+1. Development should be implemented by Visual Studio 2015.(For web application)
 
 
 ##Use Cases
@@ -145,28 +144,10 @@ Req#|Requirement|Comments|Priority|Date Rvwd
 ![Use Case 1](http://i64.tinypic.com/2m4tah2.jpg).
 ![Use Case 2](http://i64.tinypic.com/21o95yp.jpg).
 
-##Design Constraints
-###Android Application Storage Space
-
-* SCALE: The application’s need of hard drive space.
-* METER: MB.
-* MUST: No more than 20 MB.
-* PLAN: No more than 15 MB.
-* WISH: No more than 10 MB.
-* MB: DEFINED: Megabyte
-
-### Android Application Memory Usage
-
-* SCALE: The amount of Operating System Memory occupied by the application.
-* METER: Observations done from the performance log during testing
-* MUST: No more than 20 MB.
-* PLAN: No more than 16 MB.
-* WISH: No more than 10 MB.
-* MB: DEFINED: Megabyte
 
 ##Mockups
 
-### Android Application Mockups
+### Android/IOS Mockups
 
 #### Login
 
